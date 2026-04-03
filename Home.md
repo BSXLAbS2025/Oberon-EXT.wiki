@@ -11,8 +11,3 @@ Quick Start:
     Set a target: target 192.168.1.1
 
     Run your first module: exploit aux/mac_check
-
-See also:
-
-
-
