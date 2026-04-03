@@ -50,3 +50,6 @@ oberon@ext > target 192.168.1.10
 oberon@ext > exploit exploits/my_module
 
 ## Important: Your scripts must not have interactive prompts (like read). They should be fully automated, as Oberon-EXT only displays the output, it doesn't send input back to the script yet.
+
+See also:
+
