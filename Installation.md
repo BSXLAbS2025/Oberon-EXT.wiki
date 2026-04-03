@@ -12,6 +12,3 @@ System Dependencies:
 
 Troubleshooting:
 If the screen looks "broken" (staircase effect), ensure your terminal supports Ncurses and is at least 80x24 characters.
-
-See also:
-
